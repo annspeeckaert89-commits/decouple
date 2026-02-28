@@ -1,5 +1,5 @@
 multiprocessing==2.6.2.1
-numpy==1.8.0
+numpy==1.22.0
 progressbar==2.2
 scipy==0.13.3
 importlib==1.0.3
